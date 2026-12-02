@@ -1,0 +1,20 @@
+# Direct dependency lock for the TrustedSQL public source release.
+# Direct runtime and development constraints for installing the release on Python 3.11.
+# For a fully transitive lock, regenerate with pip-tools or uv in the target release environment.
+
+google-genai==2.17.0
+google-auth==2.56.3
+pydantic==2.13.2
+PyYAML==6.0.3
+SQLAlchemy==2.0.51
+psycopg2-binary==2.9.12
+sqlglot==30.11.0
+torch==2.13.0
+sentence-transformers==5.7.0
+huggingface-hub==1.27.0
+numpy==2.4.6
+
+# Development and optional training/notebook dependencies.
+pytest==9.1.1
+scikit-learn==1.9.0
+jupyter==1.1.1
